@@ -1,9 +1,29 @@
 {
   "feed_version": 1,
-  "last_scan": "2026-12-02",
+  "last_scan": "2026-12-03",
   "source": "Monitoreo automatizado DOF / SAT (días hábiles)",
   "note": "Cambios regulatorios mexicanos detectados y su estado en el software. 'actualizado' = el cálculo ya refleja el cambio. 'informativo' = sin impacto en cálculos. 'atencion' = requiere acción del contador.",
   "updates": [
+    {
+      "fecha": "2026-12-03",
+      "cambio": "DOF: Aviso mediante el cual se da a conocer el Código de Conducta de Casa de Moneda de México.",
+      "detalle": "Aviso mediante el cual se da a conocer el Código de Conducta de Casa de Moneda de México.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5806452&fecha=03/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5806452"
+    },
+    {
+      "fecha": "2026-12-03",
+      "cambio": "DOF: Modificaciones y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro p",
+      "detalle": "Modificaciones y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5806451&fecha=03/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5806451"
+    },
     {
       "fecha": "2026-12-02",
       "cambio": "DOF: Disposiciones de carácter general aplicables a las redes de medios de disposición.",
