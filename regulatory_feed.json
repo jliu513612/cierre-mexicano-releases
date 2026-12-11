@@ -1,9 +1,39 @@
 {
   "feed_version": 1,
-  "last_scan": "2026-12-10",
+  "last_scan": "2026-12-11",
   "source": "Monitoreo automatizado DOF / SAT (días hábiles)",
   "note": "Cambios regulatorios mexicanos detectados y su estado en el software. 'actualizado' = el cálculo ya refleja el cambio. 'informativo' = sin impacto en cálculos. 'atencion' = requiere acción del contador.",
   "updates": [
+    {
+      "fecha": "2026-12-11",
+      "cambio": "DOF: Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Ret",
+      "detalle": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5807406&fecha=11/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5807406"
+    },
+    {
+      "fecha": "2026-12-11",
+      "cambio": "DOF: Calendarios de presupuesto autorizados para el ejercicio fiscal 2027.",
+      "detalle": "Calendarios de presupuesto autorizados para el ejercicio fiscal 2027.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5807405"
+    },
+    {
+      "fecha": "2026-12-11",
+      "cambio": "DOF: Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades",
+      "detalle": "Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades de la Administración Pública Federal.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5807404&fecha=11/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5807404"
+    },
     {
       "fecha": "2026-12-10",
       "cambio": "DOF: Convocatoria para la certificación en materia de prevención de operaciones con recursos de procedencia ilícita y financi",
