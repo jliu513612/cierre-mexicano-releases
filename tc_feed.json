@@ -1,9 +1,9 @@
 {
-  "fecha_dof": "2026-12-11",
-  "tc_obligaciones": 19.9222,
+  "fecha_dof": "2026-12-14",
+  "tc_obligaciones": 19.8735,
   "fix_hoy": null,
-  "fecha_fix_hoy": "2026-12-14",
+  "fecha_fix_hoy": "2026-12-15",
   "fuente": "Banxico SIE SF43718 (FIX) / DOF",
-  "actualizado_utc": "2026-12-14T13:44:30Z",
+  "actualizado_utc": "2026-12-15T13:43:52Z",
   "nota": "Publicado por job diario; el cliente lo lee sin token."
 }
