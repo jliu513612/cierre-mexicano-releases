@@ -1,9 +1,89 @@
 {
   "feed_version": 1,
-  "last_scan": "2026-12-30",
+  "last_scan": "2026-12-31",
   "source": "Monitoreo automatizado DOF / SAT (días hábiles)",
   "note": "Cambios regulatorios mexicanos detectados y su estado en el software. 'actualizado' = el cálculo ya refleja el cambio. 'informativo' = sin impacto en cálculos. 'atencion' = requiere acción del contador.",
   "updates": [
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Acuerdo 8.1396.2026 por el que la Junta Directiva del Instituto de Seguridad y Servicios Sociales de los Trabajadores de",
+      "detalle": "Acuerdo 8.1396.2026 por el que la Junta Directiva del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, autoriza a que el Instituto, durante el ejercicio de 2027, podrá reducir, hasta el 100 por ciento del monto correspondiente a intereses moratorios, actualización y recargos previstos en el artículo 22 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trab",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5810014&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5810014"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Resolución final del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importa",
+      "detalle": "Resolución final del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importaciones de sosa cáustica líquida originarias de los Estados Unidos de América, independientemente del país de procedencia.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809992&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809992"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Acuerdo por el que se dan a conocer al público en general los días inhábiles del año 2027, para efectos de los actos y p",
+      "detalle": "Acuerdo por el que se dan a conocer al público en general los días inhábiles del año 2027, para efectos de los actos y procedimientos administrativos que se tramiten ante el Instituto de Administración y Avalúos de Bienes Nacionales.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809990&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809990"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027.",
+      "detalle": "Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809989&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809989"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la",
+      "detalle": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809988&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809988"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la",
+      "detalle": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809987&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809987"
+    },
+    {
+      "fecha": "2026-12-31",
+      "cambio": "DOF: Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuest",
+      "detalle": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "informativo",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809986&fecha=31/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809986"
+    },
+    {
+      "fecha": "2026-12-30",
+      "cambio": "DOF: Anexo 2 de la Resolución Miscelánea Fiscal para 2027, publicada el 29 de diciembre de 2026 en edición vespertina.",
+      "detalle": "Anexo 2 de la Resolución Miscelánea Fiscal para 2027, publicada el 29 de diciembre de 2026 en edición vespertina.",
+      "afecta": "Aviso normativo — cruzar con los artículos que el software usa (revisión humana)",
+      "estado": "atencion",
+      "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5809977&fecha=30/12/2026",
+      "origen": "monitor_dof",
+      "clave_dedup": "dof:5809977"
+    },
     {
       "fecha": "2026-12-30",
       "cambio": "DOF: Resolución que reforma y adiciona la diversa que expide el formato oficial para el reporte de operaciones relevantes, in",
